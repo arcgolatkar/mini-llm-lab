@@ -1,0 +1,24 @@
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Data & utilities
+numpy>=1.24.0
+datasets>=2.14.0       # HuggingFace datasets (WikiText-2, etc.)
+tiktoken>=0.5.1        # BPE tokenizer (OpenAI)
+transformers>=4.35.0   # For tokenizer comparison / reference only
+
+# Config & CLI
+pyyaml>=6.0
+argparse                # stdlib, listed for clarity
+
+# Logging & experiment tracking
+tqdm>=4.66.0
+matplotlib>=3.7.0       # For plotting results
+pandas>=2.0.0           # For results tables
+
+# Optional: experiment tracking (uncomment if you want wandb)
+# wandb>=0.16.0
+
+# Dev / testing
+pytest>=7.4.0
